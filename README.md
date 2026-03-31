@@ -86,17 +86,6 @@ I build interfaces that move — animated, interactive, and production-ready. Fr
 
 ---
 
-## GitHub Stats
-
-<div align="center">
-
-![Stats](https://github-readme-stats.vercel.app/api?username=TanishqTiwari7&theme=dark&hide_border=true&count_private=false)
-![Streak](https://nirzak-streak-stats.vercel.app/?user=TanishqTiwari7&theme=dark&hide_border=true)
-
-</div>
-
----
-
 <div align="center">
 <sub>Interfaces that move · Products that ship · Indore, India</sub>
 </div>
