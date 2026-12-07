@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Tanishq Tiwari, about panel</title>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   /* Source for assets/about.png. Render at 1600px wide. */
   :root { --ink:#0f1012; --muted:#585c64; --border:#e6e7ea; --y:#f7c84b; --b:#87b8ff; --p:#f3a3ba; --g:#9be2a1; --pu:#cdb7ff; }
@@ -12,6 +12,7 @@
   body { width:1600px; border-radius:44px; background:#fff; border:1.5px solid var(--border); color:var(--ink); font:400 18px/1.6 Poppins,sans-serif; letter-spacing:-.01em; padding:76px 92px 80px; display:grid; grid-template-columns:1.05fr 1fr; gap:110px; -webkit-font-smoothing:antialiased; }
   h2 { font:600 50px/1.1 Poppins; letter-spacing:-.03em; }
   .lead { margin-top:30px; font-size:25px; line-height:1.55; color:#2a2d33; letter-spacing:-.015em; }
+  .hand { margin-top:30px; font:600 40px Caveat,cursive; color:#737780; }
   .facts { align-self:end; display:grid; gap:0; }
   .fact { display:flex; gap:22px; align-items:flex-start; padding:22px 0; border-bottom:1.5px dashed rgba(15,16,18,.16); }
   .fact:last-child { border-bottom:0; }
@@ -24,13 +25,13 @@
 <body>
   <div>
     <h2>About me as a developer.</h2>
-    <p class="lead">I like building things, working out how they work, and improving them until they feel right. I would rather do the job properly than quickly, and most of my time goes into learning and getting better at the craft.</p>
+    <p class="lead">I like building things, working out how they work, and improving them until they feel right. I am happiest on a team that cares about the details, and I would love to build something good with you.</p>
+    <p class="hand">got something fun to build? say hi.</p>
   </div>
   <div class="facts">
-    <div class="fact"><span class="pico" style="--c:var(--y)"><i></i></span><div><b>I test what I ship</b><span>After Metal&#8217;s cache bug I added regression tests and CI.</span></div></div>
-    <div class="fact"><span class="pico" style="--c:var(--b)"><i></i></span><div><b>Co-owner of Team Zemo</b><span>A student dev organisation building real products.</span></div></div>
-    <div class="fact"><span class="pico" style="--c:var(--p)"><i></i></span><div><b>Design lead at Spectra Club</b><span>The departmental cultural club at AITR.</span></div></div>
-    <div class="fact"><span class="pico" style="--c:var(--g)"><i></i></span><div><b>Contest wins</b><span>First prize at the DBMS Project Exhibition and winner of CodeRelay.</span></div></div>
+    <div class="fact"><span class="pico" style="--c:var(--b)"><i></i></span><div><b>I build for production</b><span>Voice agents on live health and insurance calls, wired into Salesforce and WhatsApp.</span></div></div>
+    <div class="fact"><span class="pico" style="--c:var(--p)"><i></i></span><div><b>I design for privacy</b><span>Encrypted Kafka payloads and health-ID based messaging to meet DPDP requirements.</span></div></div>
+    <div class="fact"><span class="pico" style="--c:var(--g)"><i></i></span><div><b>I work across the stack</b><span>React and Next.js interfaces, Node.js services, PostgreSQL, Redis and Kafka.</span></div></div>
   </div>
 </body>
 </html>
