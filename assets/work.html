@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tanishq Tiwari, projects</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=JetBrains+Mono:wght@400;500&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  /* Source for assets/work.png: only the tiles, composed onto a transparent canvas (see compose.js). Render at 1600px wide.
+     Tile layout follows the case-file pattern: index and category, title, description, divider, then the stat with a caption. */
+  :root { --ink:#0f1012; --muted:#585c64; --edge:#d4d6db; --y:#f7c84b; --b:#87b8ff; --p:#f3a3ba; --g:#9be2a1; --pu:#cdb7ff; --tagy:#fdf3d2; --tagb:#e4efff; --tagp:#fde6ec; --tagg:#e1f6e3; --tagpu:#ece4ff; }
+  * { box-sizing:border-box; margin:0; }
+  body { width:1600px; background:#fff; color:var(--ink); font:400 18px/1.6 Poppins,sans-serif; letter-spacing:-.01em; -webkit-font-smoothing:antialiased; }
+  .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:32px; }
+  .tile { display:flex; flex-direction:column; min-height:500px; padding:38px 40px 40px; border:1.5px solid var(--edge); border-radius:32px; background:#fff; }
+  .top { display:flex; align-items:center; gap:16px; }
+  .idx { font:800 40px/1 "Bricolage Grotesque",sans-serif; letter-spacing:-.04em; }
+  .tag { border-radius:8px; padding:5px 12px; font:500 15px "JetBrains Mono",monospace; letter-spacing:.14em; text-transform:uppercase; color:#1d2f6b; background:var(--tg); }
+  .pico { margin-left:auto; width:38px; height:38px; border-radius:10px; background:var(--c); border:3px solid #111; display:grid; place-items:center; box-shadow:0 5px 0 rgba(0,0,0,.09); }
+  .pico i { display:flex; gap:9px; } .pico i::before, .pico i::after { content:""; width:6px; height:6px; background:#111; border-radius:1.5px; }
+  .tile h3 { margin-top:30px; font:800 40px/1.05 "Bricolage Grotesque",sans-serif; letter-spacing:-.035em; text-transform:uppercase; }
+  .tile p { margin-top:16px; font-size:20.5px; line-height:1.6; color:var(--muted); }
+  .stat { margin-top:auto; padding-top:22px; border-top:2.5px solid #111; }
+  .stat b { display:block; font:800 46px/1.05 "Bricolage Grotesque",sans-serif; letter-spacing:-.04em; }
+  .stat small { display:block; margin-top:8px; font:400 15.5px "JetBrains Mono",monospace; color:#6a6d76; }
+</style>
+</head>
+<body>
+  <div class="grid">
+    <div class="tile"><div class="top"><span class="idx">01</span><span class="pico" style="--c:var(--y)"><i></i></span></div><h3>Voicebot platform</h3><p>Production voice agents for health and insurance calls. I built the inbound IVR integration: OTP check, policy, claims and coverage lookups, and Salesforce and WhatsApp follow-ups.</p><div class="stat"><b>50M+ calls</b><small>handled by the platform</small></div></div>
+    <div class="tile"><div class="top"><span class="idx">02</span><span class="pico" style="--c:var(--pu)"><i></i></span></div><h3>CDC placement portal</h3><p>A campus placement platform for students, recruiters and company drives. I built frontend features with Team Zemo and earned a certificate of appreciation.</p><div class="stat"><b>2,500+ users</b><small>students, recruiters and admins</small></div></div>
+    <div class="tile"><div class="top"><span class="idx">03</span><span class="pico" style="--c:var(--b)"><i></i></span></div><h3>Quasar</h3><p>An AI hiring platform with live voice interviews, a built-in code editor and STAR-scored evaluations, built with Team Zemo.</p><div class="stat"><b>6 STAR axes</b><small>scored in every interview</small></div></div>
+
+    <div class="tile"><div class="top"><span class="idx">04</span><span class="pico" style="--c:var(--g)"><i></i></span></div><h3>Metal</h3><p>An open-source load balancer and HTTP cache for Node.js. I found a bug that leaked one user&#8217;s cached response to another and shipped a fix with regression tests.</p><div class="stat"><b>36 tests</b><small>run in CI on Node 20, 22 and 24</small></div></div>
+    <div class="tile"><div class="top"><span class="idx">05</span><span class="pico" style="--c:var(--p)"><i></i></span></div><h3>Type-Hard</h3><p>A multiplayer typing game with live rooms, leaderboards and accounts, built on Socket.IO, PostgreSQL and JWT.</p><div class="stat"><b>60s tests</b><small>default round, live in rooms</small></div></div>
+    <div class="tile"><div class="top"><span class="idx">06</span><span class="pico" style="--c:var(--y)"><i></i></span></div><h3>CodeBoard</h3><p>A code note manager with automatic language detection and search, running in the browser or with a Spring Boot backend.</p><div class="stat"><b>10 smart tags</b><small>predefined for quick sorting</small></div></div>
+  </div>
+</body>
+</html>
