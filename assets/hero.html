@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tanishq Tiwari profile banner</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Caveat:wght@400..700&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  /* Source for assets/hero.png. Render at 1600px wide. Colours and type follow tanishqtiwari7.github.io. */
+  :root { --ink:#0f1012; --muted:#585c64; --y:#f7c84b; --b:#87b8ff; --p:#f3a3ba; --g:#9be2a1; --pu:#cdb7ff; --gray:#d9d9d9; }
+  * { box-sizing:border-box; margin:0; }
+  body { width:1600px; height:600px; position:relative; overflow:hidden; background:#fff; color:var(--ink); font:400 18px/1.5 Poppins,sans-serif; letter-spacing:-.01em; -webkit-font-smoothing:antialiased; }
+  .checker { position:absolute; inset:0; opacity:.65; background-image:linear-gradient(to right,rgba(15,16,18,.11) 1px,transparent 1px),linear-gradient(to bottom,rgba(15,16,18,.11) 1px,transparent 1px); background-size:32px 32px;
+             -webkit-mask-image:linear-gradient(100deg,#000 0%,#000 38%,transparent 95%); mask-image:linear-gradient(100deg,#000 0%,#000 38%,transparent 95%); }
+  .pico { --s:30px; position:absolute; width:var(--s); height:var(--s); border-radius:8px; background:var(--c); border:2.5px solid #111; display:grid; place-items:center; box-shadow:0 4px 0 rgba(0,0,0,.09); }
+  .pico i { display:flex; gap:7px; } .pico i::before, .pico i::after { content:""; width:5px; height:5px; background:#111; border-radius:1px; }
+  .pico.l { --s:46px; border-radius:11px; } .pico.l i { gap:10px; } .pico.l i::before, .pico.l i::after { width:7px; height:7px; }
+  .hi { position:absolute; left:110px; top:92px; display:flex; align-items:center; gap:14px; font:600 38px Caveat; color:#737780; }
+  .hi .pico { position:static; --s:26px; }
+  h1 { position:absolute; left:104px; top:138px; font:600 122px/1 "Bricolage Grotesque",sans-serif; letter-spacing:-.045em; }
+  .what { position:absolute; left:110px; top:300px; width:700px; font-size:30px; line-height:1.4; color:#2a2d33; letter-spacing:-.015em; }
+  .open { position:absolute; left:110px; top:452px; display:flex; align-items:center; gap:14px; font:600 34px Caveat; color:#737780; }
+  .open .pico { position:static; --s:24px; }
+  .nums { position:absolute; left:960px; top:84px; width:540px; }
+  .row { position:relative; padding:20px 0 20px 76px; border-bottom:1.5px solid rgba(15,16,18,.14); }
+  .row:last-child { border-bottom:0; }
+  .row .pico { left:6px; top:36px; }
+  .row b { display:block; font:600 92px/1 "Bricolage Grotesque",sans-serif; letter-spacing:-.05em; }
+  .row .lab { display:block; margin-top:6px; font-size:19px; color:var(--muted); max-width:440px; }
+</style>
+</head>
+<body>
+  <div class="checker"></div>
+  <div class="pico" style="--c:var(--b);left:760px;top:86px"><i></i></div>
+  <div class="pico" style="--c:var(--g);left:870px;top:505px"><i></i></div>
+  <div class="pico" style="--c:var(--gray);left:60px;top:545px;--s:24px"><i></i></div>
+
+  <div class="hi"><span class="pico" style="--c:var(--y)"><i></i></span>hi, I&#8217;m</div>
+  <h1>Tanishq Tiwari</h1>
+  <p class="what">I build the backend integrations behind Bajaj Finserv Health&#8217;s AI voice agents.</p>
+  <p class="open"><span class="pico" style="--c:var(--pu)"><i></i></span>open to backend and full-stack roles</p>
+
+  <div class="nums">
+    <div class="row"><span class="pico l" style="--c:var(--y)"><i></i></span><b>3.4 lakh</b><span class="lab">voice calls a month in production, 2.9&#215; growth</span></div>
+    <div class="row"><span class="pico l" style="--c:var(--b)"><i></i></span><b>&minus;35%</b><span class="lab">cost per call while it scaled</span></div>
+    <div class="row"><span class="pico l" style="--c:var(--p)"><i></i></span><b>93%</b><span class="lab">of October&#8217;s calls ran through modules I built</span></div>
+  </div>
+</body>
+</html>
