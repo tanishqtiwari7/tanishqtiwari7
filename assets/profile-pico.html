@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tanishq Tiwari banner (Pico theme)</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Caveat:wght@400..700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  /* Source for assets/profile.png, in the colours and type of tanishqtiwari7.github.io. Render at 1600px wide. */
+  :root { --ink:#0f1012; --muted:#585c64; --border:#e6e7ea; --soft:#f6f6f7; --y:#f7c84b; --b:#87b8ff; --p:#f3a3ba; --g:#9be2a1; --pu:#cdb7ff; --gray:#d9d9d9;
+          --shadow:0 10px 28px rgba(0,0,0,.08); }
+  * { box-sizing:border-box; margin:0; }
+  body { width:1600px; background:#fff; color:var(--ink); font:400 17px/1.55 Poppins,sans-serif; letter-spacing:-.01em; padding:28px 0 0; -webkit-font-smoothing:antialiased; }
+  .hand { font-family:Caveat,cursive; }
+  .pico { --s:26px; width:var(--s); height:var(--s); border-radius:7px; background:var(--c,var(--y)); border:2px solid #111; display:grid; place-items:center; box-shadow:0 4px 0 rgba(0,0,0,.08); flex:none; }
+  .pico i { display:flex; gap:6px; } .pico i::before, .pico i::after { content:""; width:4px; height:4px; background:#111; border-radius:1px; }
+  .pico.sm { --s:34px; } .pico.lg { --s:46px; }
+
+  .nav { width:880px; height:56px; margin:0 auto; border-radius:999px; border:1px solid var(--border); background:rgba(255,255,255,.85); box-shadow:0 8px 24px rgba(0,0,0,.1); display:flex; align-items:center; justify-content:space-between; padding:0 20px; }
+  .brand { display:flex; align-items:center; gap:12px; font:600 28px Caveat,cursive; }
+  .btn { background:#171717; color:#fff; border-radius:999px; padding:9px 22px; font:500 14px Poppins; }
+
+  .hero { position:relative; height:720px; margin-top:-8px; display:grid; place-content:center; text-align:center; overflow:hidden; }
+  .checker { position:absolute; inset:0; opacity:.6; background-image:linear-gradient(to right,rgba(15,16,18,.12) 1px,transparent 1px),linear-gradient(to bottom,rgba(15,16,18,.12) 1px,transparent 1px); background-size:32px 32px; -webkit-mask-image:radial-gradient(ellipse at center,#000 30%,transparent 78%); mask-image:radial-gradient(ellipse at center,#000 30%,transparent 78%); }
+  .hero .pico { position:absolute; }
+  .hero h1 { position:relative; font:600 150px/1 "Bricolage Grotesque",sans-serif; letter-spacing:-.04em; }
+  .hero p.sub { position:relative; margin:22px auto 0; max-width:720px; font-size:24px; color:var(--muted); }
+  .hero .note { position:relative; margin-top:12px; font:500 30px Caveat; color:#737780; }
+  .stats { position:relative; margin-top:38px; display:flex; gap:18px; justify-content:center; }
+  .stat { border:1px solid var(--border); border-radius:18px; padding:16px 26px; background:#fff; box-shadow:var(--shadow); text-align:left; }
+  .stat b { display:block; font:600 36px "Bricolage Grotesque"; letter-spacing:-.03em; } .stat span { font-size:14px; color:var(--muted); }
+
+  .wrap { width:1240px; margin:0 auto; }
+  h2 { font:600 40px/1.15 Poppins; letter-spacing:-.02em; }
+  .projects { position:relative; padding:70px 0 0; }
+  .wave { position:absolute; left:0; right:0; top:0; height:100%; opacity:.4; pointer-events:none; }
+  .grid { position:relative; margin-top:36px; display:grid; grid-template-columns:1fr 1fr 1fr; gap:24px; }
+  .card { border:1px solid var(--border); border-radius:20px; background:#fff; box-shadow:var(--shadow); padding:26px; display:flex; flex-direction:column; }
+  .card h3 { margin-top:18px; font:600 21px Poppins; } .card p { margin-top:10px; font-size:14.5px; line-height:1.65; color:var(--muted); flex:1; }
+  .card .link { margin-top:18px; display:flex; align-items:center; gap:8px; font:500 14px Poppins; }
+  .tags { margin-top:14px; display:flex; flex-wrap:wrap; gap:8px; } .tags span { border:1px solid var(--border); border-radius:999px; padding:5px 12px; font-size:12px; font-weight:500; color:#333; }
+
+  .work { margin-top:96px; } .big { margin-top:30px; border:1px solid var(--border); border-radius:28px; padding:34px 38px; box-shadow:var(--shadow); }
+  .big .top { display:flex; justify-content:space-between; align-items:flex-start; } .who { display:flex; gap:18px; align-items:center; }
+  .who h3 { font:600 22px Poppins; } .who small { color:var(--muted); font-size:15px; }
+  .pill { border:1px solid var(--border); border-radius:999px; padding:8px 16px; font-size:13px; font-weight:500; }
+  .big ul { margin:24px 0 0 22px; max-width:980px; color:var(--muted); font-size:15px; line-height:1.9; }
+  .chips { margin-top:22px; display:flex; gap:8px; } .chips span { background:#f1f1f3; border-radius:999px; padding:5px 13px; font-size:12px; font-weight:500; color:#444; }
+
+  .skills { margin-top:96px; } .toolbox { margin-top:24px; display:flex; flex-wrap:wrap; gap:12px; }
+  .toolbox span { border:1px solid var(--border); border-radius:14px; padding:10px 20px; background:#fff; font-weight:500; font-size:15px; box-shadow:0 4px 12px rgba(0,0,0,.04); }
+  .toolbox span:nth-child(5n+1) { background:#fdf3d2; } .toolbox span:nth-child(5n+2) { background:#e4efff; } .toolbox span:nth-child(5n+3) { background:#fde6ec; } .toolbox span:nth-child(5n+4) { background:#e1f6e3; } .toolbox span:nth-child(5n) { background:#ece4ff; }
+
+  .focus { margin-top:96px; } .focus .card { margin-top:26px; padding:34px 38px; border-radius:28px; flex-direction:row; gap:34px; } .focus .card div { flex:1; } .focus h3 { margin-top:0; font-size:18px; } .focus p { flex:none; }
+
+  footer { margin-top:110px; border-radius:48px 48px 0 0; padding:70px 0 64px; text-align:center; background:linear-gradient(135deg,#ffe4e6,#fff1f2 55%,#fff7ed); }
+  footer h3 { font:600 36px Poppins; letter-spacing:-.02em; } footer p { margin-top:8px; color:#525252; }
+  .soc { margin-top:30px; display:flex; justify-content:center; gap:16px; align-items:center; }
+  .soc a { border:1px solid rgba(15,16,18,.12); background:rgba(255,255,255,.8); border-radius:999px; padding:10px 22px; font-weight:500; font-size:15px; }
+  .soc .go { background:#171717; color:#fff; border-color:#171717; }
+</style>
+</head>
+<body>
+  <div class="nav"><div class="brand"><span class="pico" style="--c:var(--y)"><i></i></span>Tanishq</div><span class="btn">Resume</span></div>
+
+  <section class="hero">
+    <div class="checker"></div>
+    <span class="pico sm" style="--c:var(--b);top:150px;left:230px"><i></i></span>
+    <span class="pico sm" style="--c:var(--g);top:300px;left:150px"><i></i></span>
+    <span class="pico" style="--c:var(--p);top:200px;right:230px"><i></i></span>
+    <span class="pico sm" style="--c:var(--y);top:470px;right:180px"><i></i></span>
+    <span class="pico" style="--c:var(--gray);top:560px;left:380px"><i></i></span>
+    <span class="pico sm" style="--c:var(--pu);top:120px;right:430px"><i></i></span>
+    <span class="pico" style="--c:var(--g);top:560px;right:420px"><i></i></span>
+    <h1>Tanishq Tiwari</h1>
+    <p class="sub">Software Engineer building backends, voice systems, and interfaces at Bajaj Finserv Health. Indore.</p>
+    <div class="stats">
+      <div class="stat"><b>11 APIs</b><span>behind one inbound IVR</span></div>
+      <div class="stat"><b>−29.9%</b><span>prompt tokens across 17 agents</span></div>
+      <div class="stat"><b>2,500+</b><span>users on a campus portal</span></div>
+    </div>
+    <p class="note hand">open to backend and full-stack roles</p>
+  </section>
+
+  <section class="projects">
+    <svg class="wave" viewBox="0 0 800 450" preserveAspectRatio="none"><defs><linearGradient id="w" x1="0" x2="1"><stop offset="0" stop-color="hsl(30,100%,50%)"/><stop offset="1" stop-color="hsl(30,100%,70%)"/></linearGradient></defs>
+      <path d="M799,32C717,49 432,83 369,122C306,161 537,186 467,237C397,288 91,361 3,391" fill="none" stroke="url(#w)" stroke-width="31" stroke-linecap="round"/></svg>
+    <div class="wrap" style="position:relative">
+      <h2>Puzzle pieces I&#8217;ve shipped.</h2>
+      <div class="grid">
+        <article class="card"><span class="pico sm" style="--c:var(--y)"><i></i></span><h3>Voicebot IVR integration</h3>
+          <p>OTP auth, policy status, claims and coverage over 11 APIs, with Salesforce service requests created automatically and WhatsApp follow-ups for calls that did not convert.</p>
+          <div class="tags"><span>Kafka</span><span>Salesforce</span><span>WhatsApp</span></div><div class="link">At Bajaj Finserv Health ↗</div></article>
+        <article class="card"><span class="pico sm" style="--c:var(--b)"><i></i></span><h3>Prompt reducer</h3>
+          <p>A regex pass, then a temperature-0 LLM pass, verified by tokenizer so agent behaviour does not change. Cut system-prompt tokens by 29.9% across 17 agent prompts.</p>
+          <div class="tags"><span>LLM</span><span>Regex</span><span>Tokenizer</span></div><div class="link">At Bajaj Finserv Health ↗</div></article>
+        <article class="card"><span class="pico sm" style="--c:var(--p)"><i></i></span><h3>CDC placement portal</h3>
+          <p>I built frontend features for students, recruiters, company drives, applications and placement workflows, with Team Zemo. It serves 2,500+ users.</p>
+          <div class="tags"><span>React</span><span>Tailwind CSS</span><span>Spring Boot</span></div><div class="link">cdc.acropolis.teamzemo.tech ↗</div></article>
+        <article class="card"><span class="pico sm" style="--c:var(--g)"><i></i></span><h3>Metal</h3>
+          <p>A load balancer and HTTP cache for Node. Version 1 could serve one user&#8217;s cached response to another; I found it and shipped version 2 with regression tests and CI.</p>
+          <div class="tags"><span>Node.js</span><span>Redis</span><span>HTTP</span></div><div class="link">github.com/tanishqtiwari7/Metal-Core ↗</div></article>
+        <article class="card"><span class="pico sm" style="--c:var(--pu)"><i></i></span><h3>Type-Hard</h3>
+          <p>A multiplayer typing game with rooms, leaderboards and live stats over Socket.IO and PostgreSQL, behind JWT authentication.</p>
+          <div class="tags"><span>React</span><span>Socket.IO</span><span>PostgreSQL</span></div><div class="link">github.com/tanishqtiwari7/Type-Hard ↗</div></article>
+        <article class="card"><span class="pico sm" style="--c:var(--y)"><i></i></span><h3>Prizes and thanks</h3>
+          <p>First prize at the DBMS Project Exhibition, winner of CodeRelay, and a certificate of appreciation for the CDC placement portal.</p>
+          <div class="tags"><span>Dept. of CSE</span><span>Intra-college</span></div><div class="link">Design lead, Spectra Club ↗</div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap work">
+    <h2>Where I&#8217;ve worked.</h2>
+    <div class="big">
+      <div class="top"><div class="who"><span class="pico sm" style="--c:var(--b)"><i></i></span><div><h3>Bajaj Finserv Health Ltd</h3><small>Software Engineer · Voicebot, AI voice-agent platform</small></div></div><span class="pill">Jun 2026 – Present</span></div>
+      <ul><li>Built the inbound IVR integration (11 APIs covering OTP auth, policy status, claims and coverage) with automatic Salesforce service-request creation.</li>
+        <li>Added WhatsApp fallback journeys for calls that did not convert.</li>
+        <li>Designed a two-stage prompt reducer that cut system-prompt tokens by 29.9% across 17 agent prompts.</li>
+        <li>Built Kafka payload encryption for DPDP requirements and health-ID based messaging.</li></ul>
+      <div class="chips"><span>Kafka</span><span>Salesforce</span><span>IVR</span><span>LLM prompts</span></div>
+    </div>
+  </section>
+
+  <section class="wrap skills">
+    <h2>Blocks I keep in my toolbox.</h2>
+    <div class="toolbox"><span>Node.js</span><span>TypeScript</span><span>Express</span><span>Kafka</span><span>Redis</span><span>PostgreSQL</span><span>MongoDB</span><span>MySQL</span><span>Socket.IO</span><span>Docker</span><span>React</span><span>Next.js</span><span>Tailwind CSS</span><span>Git</span><span>C++</span></div>
+  </section>
+
+  <section class="wrap focus">
+    <h2>What I&#8217;m focused on.</h2>
+    <div class="card">
+      <div><h3>B.Tech, Final Year</h3><p>Computer Science at Acropolis Institute of Technology and Research, class of 2027.</p></div>
+      <div><h3>Building with Team Zemo</h3><p>Collaborative products, from placement portals to hiring tools.</p></div>
+      <div><h3>Off the clock</h3><p>Sketching, music, and thinking through ideas. Design lead at Spectra Club.</p></div>
+    </div>
+  </section>
+
+  <footer>
+    <h3>Let&#8217;s build something great.</h3>
+    <p>Open for internships, collaborations, and full-time backend roles.</p>
+    <div class="soc"><a>GitHub</a><a>LinkedIn</a><a>Instagram</a><a class="go">tanishqtiwari7.github.io →</a></div>
+  </footer>
+</body>
+</html>
